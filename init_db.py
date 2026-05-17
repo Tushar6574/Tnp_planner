@@ -124,8 +124,8 @@ class TnPDatabaseManager:
         # Seed sample coordinators with custom availability schedules
         self.con.execute("""
             INSERT INTO coordinators (coordinator_id, name, free_slots) VALUES 
-            ('C001', 'Arjun Sharma', ['Mon_Morning', 'Tue_Afternoon', 'Sat_Morning']),
-            ('C002', 'Neha Patil', ['Mon_Morning', 'Wed_Morning', 'Sat_Morning'])
+            ('C001', 'Tushar', ['Mon_Morning', 'Tue_Afternoon', 'Sat_Morning']),
+            ('C002', 'Darshan', ['Mon_Morning', 'Wed_Morning', 'Sat_Morning'])
             ON CONFLICT DO NOTHING;
         """)
         print("Data seeding successfully completed.")
